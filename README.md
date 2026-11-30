@@ -206,7 +206,7 @@ def train_model(model, train_loader, test_loader, loss_fn, optimizer, epochs=3):
 <img width="677" height="250" alt="image" src="https://github.com/user-attachments/assets/b908588a-4752-4370-9192-0f395d4e0c95" />
 
 ### Sample Text Prediction
-<img width="548" height="499" alt="image" src="https://github.com/user-attachments/assets/2728fc85-58e5-4fe9-9b5e-4dff8e664ecc" />
+![alt text](<Screenshot 2026-11-30 091747.png>)
 
 
 ## RESULT
